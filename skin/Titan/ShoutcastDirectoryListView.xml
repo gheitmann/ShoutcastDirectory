@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<window>
+  <id>2345</id>
+  <defaultcontrol>2</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <controls>
+    <control><description>background</description><type>image</type><id>0</id><posX>0</posX><posY>0</posY><width>1920</width><height>1080</height><texture>background.png</texture></control>
+    <control><description>title</description><type>label</type><id>0</id><posX>80</posX><posY>45</posY><width>900</width><height>70</height><font>font20</font><textcolor>ffffffff</textcolor><label>Shoutcast Directory</label></control>
+    <control><description>tag</description><type>label</type><id>0</id><posX>980</posX><posY>55</posY><width>860</width><height>50</height><align>right</align><font>font14</font><textcolor>ffb8d8ff</textcolor><label>#Shoutcast.Tag</label></control>
+    <control>
+      <description>station list</description>
+      <type>listcontrol</type>
+      <id>2</id>
+      <posX>100</posX><posY>150</posY><width>1720</width><height>760</height>
+      <textXOff>40</textXOff>
+      <textYOff>8</textYOff>
+      <textureHeight>54</textureHeight>
+      <itemHeight>50</itemHeight>
+      <font>font13</font>
+      <textcolor>ffffffff</textcolor>
+      <textureFocus>listcontrol_item_selected.png</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+      <selectedcolor>ffffffff</selectedcolor>
+      <itemzoom>no</itemzoom>
+      <scrollOffset>3</scrollOffset>
+      <dimColor>ff888888</dimColor>
+      <spinPosX>10000</spinPosX><spinPosY>10000</spinPosY>
+      <showlabel2>no</showlabel2>
+      <onleft>2</onleft><onright>2</onright>
+    </control>
+    <control><description>status</description><type>label</type><id>0</id><posX>80</posX><posY>985</posY><width>1760</width><height>40</height><font>font13</font><textcolor>ff9fd4ff</textcolor><label>#Shoutcast.Status</label></control>
+  </controls>
+</window>
