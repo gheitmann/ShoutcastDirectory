@@ -1,0 +1,25 @@
+{
+  "name": "Shoutcast Directory",
+  "id": "7486cf9c-d4c0-4312-93a3-23a1d0dd6d9a",
+  "version": [
+    0,
+    9,
+    5,
+    999
+  ],
+  "author": "Technick; clean-room MediaPortal 1.39 rebuild by gheitmann",
+  "homepage": "https://github.com/gheitmann/ShoutcastDirectory",
+  "forum_page": "https://forum.team-mediaportal.com/",
+  "description": "Internet radio directory (Radio Browser API) for MediaPortal 1.39",
+  "release_date": "2026-12-21T00:00:00",
+  "files": [
+    {
+      "local": "bin/Release/ShoutcastDirectoryPlugin.dll",
+      "dest": "%Plugins%\\Windows\\ShoutcastDirectoryPlugin.dll"
+    },
+    {
+      "local": "skin/Titan/ShoutcastDirectoryListView.xml",
+      "dest": "%Skin%\\Titan\\ShoutcastDirectoryListView.xml"
+    }
+  ]
+}
