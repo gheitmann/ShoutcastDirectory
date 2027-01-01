@@ -1,5 +1,13 @@
 # Shoutcast Directory 0.9.5.999 for MediaPortal 1.39
 
+## Original project
+
+- Original repository: https://www.team-mediaportal.com/extensions/plugins/music/shoutcast-directory
+- Original author(s): technick, vertiger, splatterpop
+- Licence: Freeware (per the original extension listing).
+- This repository is an unofficial MediaPortal 1.39 port maintained by the
+  Mediaportal-Plugin-Team. All credit for the original work remains with its authors.
+
 Clean-room 1.39 rebuild of Shoutcast Directory (author Technick, version 0.9.5). The retired yp.shoutcast.com directory is replaced by the public Radio Browser API.
 
 | Item | Value |
